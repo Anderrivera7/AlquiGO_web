@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turquoise: #079d9b;
+  --color-turquoise-dark: #068280;
+  --color-turquoise-light: #e6f7f7;
+  --color-yellow: #facb47;
+  --color-yellow-light: #fef9e7;
+  --color-orange: #f68518;
+  --color-orange-light: #fef3e8;
+  --color-green-dark: #2f673d;
+  --color-green-light: #e8f2eb;
+  --color-gray-light: #f8fafc;
+  --color-gray-border: #e2e8f0;
+  --color-gray-text: #475569;
+  --color-gray-muted: #94a3b8;
+  --color-gray-heading: #0f172a;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-soft: 0 2px 12px -2px rgb(15 23 42 / 0.06);
+  --shadow-card: 0 12px 40px -12px rgb(15 23 42 / 0.12);
+  --shadow-nav: 0 1px 0 rgb(226 232 240);
+  --radius-card: 1rem;
+  --radius-xl: 1.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-white text-gray-text antialiased;
+  }
+
+  ::selection {
+    @apply bg-turquoise/20 text-green-dark;
+  }
+
+  label {
+    @apply text-sm font-medium text-gray-heading;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24;
+  }
+
+  .container-wide {
+    @apply mx-auto max-w-6xl;
+  }
+
+  .heading-xl {
+    @apply text-3xl font-bold leading-[1.15] tracking-tight text-gray-heading sm:text-4xl lg:text-5xl;
+  }
+
+  .heading-lg {
+    @apply text-2xl font-bold tracking-tight text-gray-heading sm:text-3xl;
+  }
+
+  .text-body {
+    @apply text-base leading-relaxed text-gray-text sm:text-lg;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-turquoise-light px-3 py-1 text-xs font-semibold uppe
